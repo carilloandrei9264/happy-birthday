@@ -72,16 +72,16 @@ canvas { position: fixed; inset: 0; pointer-events: none; z-index: 1; }
 }
 .open .letter {
   z-index: 6;
-  transform: translateY(-90%) scale(1.12);
+  transform: translateY(-70%) scale(1.12);
   box-shadow: 0 0 60px rgba(255,224,131,.7);
-  transition: transform 2.2s cubic-bezier(.16,1,.3,1) .6s, box-shadow 1.8s ease .9s;
+  transition: transform 1.4s cubic-bezier(.16,1,.3,1) 1.5s, box-shadow 1.8s ease 2s, z-index 0s 2.6s;
 }
 .letter h1 { margin: 0 0 6px; font-size: clamp(1.5rem, 7vw, 2rem); line-height: 1.15; font-weight: 700; }
 .w { display: inline-block; white-space: nowrap; margin-right: .25em; }
 .ch { display: inline-block; opacity: 0; transform: translateY(14px) scale(.4); transition: opacity .2s, transform .2s; }
 .open .ch {
   opacity: 1; transform: none;
-  transition: opacity .35s ease calc(2.85s + var(--i) * 30ms), transform .6s cubic-bezier(.34,1.8,.5,1) calc(2.85s + var(--i) * 30ms);
+  transition: opacity .35s ease calc(1.1s + var(--i) * 15ms), transform .6s cubic-bezier(.34,1.8,.5,1) calc(1.1s + var(--i) * 15ms);
 }
 .letter p {
   margin: 0; font-family: "Caveat", "Segoe Script", cursive; font-size: clamp(1.15rem, 5vw, 1.5rem); line-height: 1.25;
